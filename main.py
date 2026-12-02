@@ -14,7 +14,7 @@ Heat the oven to 170°C (325°F). Butter and line a 23 cm tin.
 1. Beat butter and sugar 4 minutes until pale and fluffy.
 2. Beat in eggs one at a time, then fold in mashed bananas.
 3. Fold in flour in two goes, just until no streaks remain.
-Bake 60–70 minutes until deep golden and a skewer comes out with moist crumbs. Cool 15 minutes in the tin, then on a rack. Buttery tender crumb, caramelised crust, warm toffee-and-banana aroma.
+Bake 60–70 minutes until deep golden and a skewer in the centre comes out with a few moist crumbs, never wet batter. Cool 15 min in the tin, then on a rack. Buttery crumb, caramelised crust, banana-toffee aroma.
 
 VARIATIONS: Toasted walnut — fold in 100 g chopped walnuts. Chocolate swirl — marble in 60 g melted dark chocolate.
 
